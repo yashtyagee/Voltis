@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-display: "Syne", system-ui, sans-serif;
+  
+  --color-vol-bg: #030303;
+  --color-vol-card: rgba(255, 255, 255, 0.02);
+  --color-vol-card-border: rgba(255, 255, 255, 0.05);
+  --color-vol-accent: #00E5FF;
+  --color-vol-accent-hover: #5CFFFA;
+  --color-vol-secondary: #B026FF;
+  --color-vol-text: #F8F9FA;
+  --color-vol-text-muted: #8A8F98;
+}
+
+:root {
+  background-color: var(--color-vol-bg);
+  color: var(--color-vol-text);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-vol-bg);
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(0, 229, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(176, 38, 255, 0.05) 0%, transparent 50%);
+  min-height: 100vh;
+  color: var(--color-vol-text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.04em;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+}
